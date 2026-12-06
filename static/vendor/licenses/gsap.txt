@@ -1,0 +1,9 @@
+GSAP 3.13.0 and ScrollTrigger 3.13.0
+Copyright 2025, GreenSock. All rights reserved.
+Author: Jack Doyle, jack@greensock.com
+
+These files are governed by the GSAP Standard No Charge License, not MIT.
+Current authoritative terms: https://gsap.com/standard-license/
+Also available at https://gsap.com/community/standard-license/
+License reviewed on 2026-12-02. This healthcare workforce website is a permitted website use.
+Original proprietary notices remain in the distributed JavaScript files.

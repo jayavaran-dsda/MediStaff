@@ -1,0 +1,15 @@
+MediStaff — start here
+
+1. Open the extracted MediStaff folder in VS Code.
+2. Read README.md, then docs/WINDOWS_SETUP.md.
+3. Install Python dependencies and create your private .env using scripts/configure.py.
+4. Run migrations, create your administrator, and seed fictional demo data.
+5. Run python manage.py runserver and open http://127.0.0.1:8000/.
+
+To publish later, follow docs/PYTHONANYWHERE.md. Use SQLite for a new free account.
+
+There are no default passwords. The setup commands let you choose them privately.
+The ZIP intentionally excludes .env, virtual environments, databases and uploaded portraits.
+
+40 backend tests passed using SQLite. MySQL, Windows execution and live PythonAnywhere
+hosting remain unverified. See docs/TEST_RESULTS.md for the exact scope.

@@ -1,0 +1,10 @@
+# Paste into the WSGI file linked on PythonAnywhere's Web tab.
+# Replace YOUR_USERNAME with your actual account name.
+import os
+import sys
+project_path = '/home/YOUR_USERNAME/MediStaff'
+if project_path not in sys.path:
+    sys.path.insert(0, project_path)
+os.environ['DJANGO_SETTINGS_MODULE'] = 'config.settings'
+from django.core.wsgi import get_wsgi_application
+application = get_wsgi_application()

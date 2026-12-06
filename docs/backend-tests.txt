@@ -1,0 +1,76 @@
+Creating test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+Found 40 test(s).
+Operations to perform:
+  Synchronize unmigrated apps: messages, staticfiles
+  Apply all migrations: admin, auth, contenttypes, sessions, workforce
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying sessions.0001_initial... OK
+  Applying workforce.0001_initial... OK
+  Applying workforce.0002_alter_staff_phone...test_admin_account_creation_and_role_update (workforce.tests.WorkforceTests.test_admin_account_creation_and_role_update) ... ok
+test_all_admin_pages_render (workforce.tests.WorkforceTests.test_all_admin_pages_render) ... ok
+test_approved_leave_immutable_and_idor (workforce.tests.WorkforceTests.test_approved_leave_immutable_and_idor) ... ok
+test_archive_disables_linked_login (workforce.tests.WorkforceTests.test_archive_disables_linked_login) ... ok
+test_attendance_crud_and_duplicate (workforce.tests.WorkforceTests.test_attendance_crud_and_duplicate) ... ok
+test_attendance_database_unique (workforce.tests.WorkforceTests.test_attendance_database_unique) ... ok
+test_attendance_invalid_dates (workforce.tests.WorkforceTests.test_attendance_invalid_dates) ... ok
+test_custom_errors (workforce.tests.WorkforceTests.test_custom_errors) ... ok
+test_dashboard_does_not_infer_absence (workforce.tests.WorkforceTests.test_dashboard_does_not_infer_absence) ... ok
+test_department_crud_and_protected_delete (workforce.tests.WorkforceTests.test_department_crud_and_protected_delete) ... ok
+test_failed_login_and_throttling (workforce.tests.WorkforceTests.test_failed_login_and_throttling) ... ok
+test_future_leave_no_future_attendance (workforce.tests.WorkforceTests.test_future_leave_no_future_attendance) ... ok
+test_hr_cannot_manage_departments_or_accounts (workforce.tests.WorkforceTests.test_hr_cannot_manage_departments_or_accounts) ... ok
+test_inactive_employee_cannot_receive_shift (workforce.tests.WorkforceTests.test_inactive_employee_cannot_receive_shift) ... ok
+test_invalid_filters_do_not_crash (workforce.tests.WorkforceTests.test_invalid_filters_do_not_crash) ... ok
+test_invalid_required_fields_return_form_errors (workforce.tests.WorkforceTests.test_invalid_required_fields_return_form_errors) ... ok
+test_leave_approval_generates_elapsed_attendance (workforce.tests.WorkforceTests.test_leave_approval_generates_elapsed_attendance) ... ok
+test_leave_attendance_requires_approved_leave (workforce.tests.WorkforceTests.test_leave_attendance_requires_approved_leave) ... ok
+test_leave_conflicts_with_attendance (workforce.tests.WorkforceTests.test_leave_conflicts_with_attendance) ... ok
+test_leave_overlap_and_dates (workforce.tests.WorkforceTests.test_leave_overlap_and_dates) ... ok
+test_leave_reject_cancel_and_staff_submit (workforce.tests.WorkforceTests.test_leave_reject_cancel_and_staff_submit) ... ok
+test_login_and_post_logout (workforce.tests.WorkforceTests.test_login_and_post_logout) ... ok
+test_manager_cannot_review_own_leave (workforce.tests.WorkforceTests.test_manager_cannot_review_own_leave) ... ok
+test_night_shift_overlap_next_day_and_leave (workforce.tests.WorkforceTests.test_night_shift_overlap_next_day_and_leave) ... ok
+test_overnight_attendance_and_time_validation (workforce.tests.WorkforceTests.test_overnight_attendance_and_time_validation) ... ok
+test_password_change_and_csrf (workforce.tests.WorkforceTests.test_password_change_and_csrf) ... ok
+test_photo_upload_and_private_access (workforce.tests.WorkforceTests.test_photo_upload_and_private_access) ... ok
+test_portrait_path_is_protected (workforce.tests.WorkforceTests.test_portrait_path_is_protected) ... ok
+test_profile_cannot_change_salary_or_department (workforce.tests.WorkforceTests.test_profile_cannot_change_salary_or_department) ... ok
+test_public_and_protected_pages (workforce.tests.WorkforceTests.test_public_and_protected_pages) ... ok
+test_reject_fake_and_oversized_images (workforce.tests.WorkforceTests.test_reject_fake_and_oversized_images) ... ok
+test_reports_filters_csv_and_formula_protection (workforce.tests.WorkforceTests.test_reports_filters_csv_and_formula_protection) ... ok
+test_search_sort_filter_pagination (workforce.tests.WorkforceTests.test_search_sort_filter_pagination) ... ok
+test_seed_idempotent_refresh_preserves_other_data (workforce.tests.WorkforceTests.test_seed_idempotent_refresh_preserves_other_data) ... ok
+test_shift_crud_and_equal_times (workforce.tests.WorkforceTests.test_shift_crud_and_equal_times) ... ok
+test_staff_create_edit_archive_and_delete_empty (workforce.tests.WorkforceTests.test_staff_create_edit_archive_and_delete_empty) ... ok
+test_staff_duplicate_id_and_email_case_insensitive (workforce.tests.WorkforceTests.test_staff_duplicate_id_and_email_case_insensitive) ... ok
+test_staff_privacy_and_role_enforcement (workforce.tests.WorkforceTests.test_staff_privacy_and_role_enforcement) ... ok
+test_staff_with_history_cannot_be_deleted (workforce.tests.WorkforceTests.test_staff_with_history_cannot_be_deleted) ... ok
+test_sync_leave_attendance_idempotent (workforce.tests.WorkforceTests.test_sync_leave_attendance_idempotent) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 5.095s
+
+OK
+Destroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+ OK
+System check identified no issues (0 silenced).
